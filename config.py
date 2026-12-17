@@ -138,7 +138,7 @@ CLONE_MODE = 'False'
 # Clone file channel: Public channel used to send files for clone bots.
 # Username without @.
 # Example: MyFileChannel
-PUBLIC_FILE_CHANNEL = ''
+PUBLIC_FILE_CHANNEL = 'MyFileChannel'
 
 
 # ---------- Verify & Shortlinks ----------
@@ -151,10 +151,10 @@ VERIFY_TIME = '24hour'
 
 # Verify: shortener site: Domain of the shortener used for verification.
 # Example: example.com
-VERIFY_SHORTLINK_URL = ''
+VERIFY_SHORTLINK_URL = 'vplink.in'
 
 # Verify: shortener API key: API key from that shortener's account page.
-VERIFY_SHORTLINK_API = ''
+VERIFY_SHORTLINK_API = '5aad8e36fb33a4b7ee006e59c22dd58b8e985248'
 
 # How-to-verify video: Link to a video that shows users how to verify.
 # Example: https://t.me/yourchannel/10
@@ -166,10 +166,10 @@ SHORTLINK_MODE = ''
 
 # Files: shortener site: Domain of the shortener used on file links.
 # Example: example.com
-SHORTLINK_URL = ''
+SHORTLINK_URL = 'vplink.in'
 
 # Files: shortener API key: API key from that shortener's account page.
-SHORTLINK_API = ''
+SHORTLINK_API = '5aad8e36fb33a4b7ee006e59c22dd58b8e985248'
 
 # Show tutorial button: Shows a 'how to open the link' button. This is
 # the default for groups; each group can change it in its own settings.
@@ -208,62 +208,62 @@ REFERRAL_PREMIUM_TIME = '1month'
 # Owner ID: The only person who can open this panel. Changing it can
 # lock you out.
 # Example: 123456789
-OWNER_ID = ''
+OWNER_ID = '7971813219'
 
 # Inline search users: If filled, only these users and admins can use
 # inline search. Empty: everyone.
 # Example: 123456789
-AUTH_USERS = ''
+AUTH_USERS = '7971813219'
 
 # File store channels: Channels used by the /batch file store.
 # Example: -1001234567890
-FILE_STORE_CHANNEL = ''
+FILE_STORE_CHANNEL = '-1005880047290'
 
 # Delete channels: Forward a file here to remove it from the database.
 # Example: -1001234567890
-DELETE_CHANNELS = ''
+DELETE_CHANNELS = '-1005976467928'
 
 # Support group ID: In this group the bot only counts results and sends
 # no files.
 # Example: -1001234567890
-SUPPORT_CHAT_ID = ''
+SUPPORT_CHAT_ID = '-1003891112382'
 
 
 # ---------- Branding ----------
 # Start pictures: Image links for the /start message. Separate several
 # with spaces.
 # Example: https://example.com/a.jpg
-START_PICTURES = ''
+START_PICTURES = 'https://h.uguu.se/hgkXkyyhMKBV.jpeg'
 
 # Owner link: Where the 'Owner' and payment buttons go.
 # Example: https://t.me/your_username
-OWNER_LINK = ''
+OWNER_LINK = 'https://t.me/Im_peter_01'
 
 # Updates channel link: Where the 'Updates Channel' button goes.
 # Example: https://t.me/yourchannel
-UPDATES_CHANNEL_LINK = ''
+UPDATES_CHANNEL_LINK = 'https://t.me/HDL_Bot_update'
 
 # Group link: Where the 'Group' buttons go.
 # Example: https://t.me/yourgroup
-GROUP_LINK = ''
+GROUP_LINK = 'https://t.me/HDL_Bot_update'
 
 # Support group username: Support group username, without @.
 # Example: yourgroup
-SUPPORT_CHAT = ''
+SUPPORT_CHAT = '@Im_Peter_01'
 
 # File name tag: Text added before file names.
 # Example: @YourChannel
-FILE_PREFIX = ''
+FILE_PREFIX = '@Official_HDL - '
 
 # Button popup text: Small popup shown on some button taps.
 # Example: Search your own file
 BUTTON_ALERT_TEXT = ''
 
 # File caption: Caption under each sent file.
-CUSTOM_FILE_CAPTION = ''
+CUSTOM_FILE_CAPTION = '@Official_HDL - {file_name}'
 
 # Batch file caption: Caption for files sent by /batch links.
-BATCH_FILE_CAPTION = ''
+BATCH_FILE_CAPTION = '@Official_HDL - {file_name}'
 
 # Movie info layout: Template of the movie info message.
 TMDB_TEMPLATE = ''
@@ -272,39 +272,39 @@ TMDB_TEMPLATE = ''
 # ---------- Advanced ----------
 # Session name: Name of the bot's login session. Normally leave as is.
 # Example: TechVJBot
-SESSION = ''
+SESSION = 'Official_HDL'
 
 # Database name: MongoDB database name. Changing it hides your old data.
-DATABASE_NAME = ''
+DATABASE_NAME = 'Official_HDL'
 
 # Files collection name: Where files are stored. Changing it hides
 # indexed files.
-COLLECTION_NAME = ''
+COLLECTION_NAME = '@Official_HDL'
 
 # Database size limit (MB): New data moves to the next database after
 # this size.
 # Example: 450
-DB_LIMIT_MB = ''
+DB_LIMIT_MB = '500'
 
 # Inline cache (seconds): How long Telegram remembers inline search
 # results.
 # Example: 1800
-CACHE_TIME = ''
+CACHE_TIME = '2000'
 
 # Max names in movie info: Limits long lists such as cast members.
 # Example: 10
-MAX_LIST_ITEMS = ''
+MAX_LIST_ITEMS = '10'
 
 # Web port: Port of the web server. Your host usually sets it.
 # Example: 8080
-PORT = ''
+PORT = '8080'
 
 # Flood wait limit (seconds): Telegram waits shorter than this are
 # handled automatically.
 # Example: 60
-SLEEP_THRESHOLD = ''
+SLEEP_THRESHOLD = '60'
 
 # Keep-alive ping (seconds): How often the bot visits its Stream URL to
 # stay awake.
 # Example: 1200
-PING_INTERVAL = ''
+PING_INTERVAL = '1500'
